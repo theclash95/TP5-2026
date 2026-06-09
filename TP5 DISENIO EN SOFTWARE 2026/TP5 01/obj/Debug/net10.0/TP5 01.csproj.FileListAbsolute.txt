@@ -1,0 +1,14 @@
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\bin\Debug\net10.0\TP5 01.exe
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\bin\Debug\net10.0\TP5 01.deps.json
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\bin\Debug\net10.0\TP5 01.runtimeconfig.json
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\bin\Debug\net10.0\TP5 01.dll
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\bin\Debug\net10.0\TP5 01.pdb
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.AssemblyInfoInputs.cache
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.AssemblyInfo.cs
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.csproj.CoreCompileInputs.cache
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.dll
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\refint\TP5 01.dll
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.pdb
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\TP5 01.genruntimeconfig.cache
+C:\Users\Alejo\source\repos\TP5 DISENIO EN SOFTWARE 2026\TP5 01\obj\Debug\net10.0\ref\TP5 01.dll

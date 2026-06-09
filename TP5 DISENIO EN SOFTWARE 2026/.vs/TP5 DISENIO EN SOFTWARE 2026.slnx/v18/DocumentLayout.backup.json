@@ -1,0 +1,97 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{13DD0C1E-D171-4E06-AF6A-90BC609170B2}|TP5 04\\TP5 04.csproj|c:\\users\\alejo\\source\\repos\\tp5 disenio en software 2026\\tp5 04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{13DD0C1E-D171-4E06-AF6A-90BC609170B2}|TP5 04\\TP5 04.csproj|solutionrelative:tp5 04\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D3A50E8-5177-4766-B837-7D08EBC1278A}|TP5 03\\TP5 03.csproj|c:\\users\\alejo\\source\\repos\\tp5 disenio en software 2026\\tp5 03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D3A50E8-5177-4766-B837-7D08EBC1278A}|TP5 03\\TP5 03.csproj|solutionrelative:tp5 03\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C878FBB5-4FF6-40DF-B62A-B644016FA1C5}|TP5 02\\TP5 02.csproj|c:\\users\\alejo\\source\\repos\\tp5 disenio en software 2026\\tp5 02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C878FBB5-4FF6-40DF-B62A-B644016FA1C5}|TP5 02\\TP5 02.csproj|solutionrelative:tp5 02\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{947DFB9B-E54F-4797-A79E-234A1A607DC4}|TP5 01\\TP5 01.csproj|c:\\users\\alejo\\source\\repos\\tp5 disenio en software 2026\\tp5 01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{947DFB9B-E54F-4797-A79E-234A1A607DC4}|TP5 01\\TP5 01.csproj|solutionrelative:tp5 01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 01\\Program.cs",
+              "RelativeDocumentMoniker": "TP5 01\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 01\\Program.cs",
+              "RelativeToolTip": "TP5 01\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T23:49:17.161Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 04\\Program.cs",
+              "RelativeDocumentMoniker": "TP5 04\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 04\\Program.cs",
+              "RelativeToolTip": "TP5 04\\Program.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-09T01:05:00.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 03\\Program.cs",
+              "RelativeDocumentMoniker": "TP5 03\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 03\\Program.cs",
+              "RelativeToolTip": "TP5 03\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T18:01:12.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 02\\Program.cs",
+              "RelativeDocumentMoniker": "TP5 02\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejo\\source\\repos\\TP5 DISENIO EN SOFTWARE 2026\\TP5 02\\Program.cs",
+              "RelativeToolTip": "TP5 02\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-07T23:50:56.753Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
